@@ -34,8 +34,8 @@ export default function Home() {
             <h1 className="font-serif text-6xl leading-[1.04] sm:text-7xl lg:text-8xl">Taste the<br />soul of<br /><span className="italic text-[#d8a66b]">Ethiopia.</span></h1>
             <p className="mt-8 max-w-xl text-base leading-8 text-white/80 sm:text-lg">Discover traditional Ethiopian flavours, warm hospitality and cultural experiences at Gojo Ethiopian Traditional Restaurant in Gigiri, Nairobi.</p>
             <div className="mt-10 flex flex-wrap gap-3">
-              <a href="#menu" className="bg-[#b67843] px-7 py-4 text-[10px] font-semibold tracking-[0.18em] text-white hover:bg-[#92582f]">EXPLORE THE FULL MENU</a>
-              <a href="#culture" className="border border-white/60 px-7 py-4 text-[10px] tracking-[0.18em] text-white hover:bg-white hover:text-[#291b14]">DISCOVER GOJO</a>
+              <a href="#menu" className="inline-flex items-center justify-center rounded-full bg-[#b67843] px-8 py-[1.05rem] text-[10px] font-semibold tracking-[0.18em] text-white shadow-[0_8px_24px_rgba(0,0,0,0.22)] transition-all duration-300 hover:-translate-y-0.5 hover:bg-[#92582f] hover:shadow-[0_12px_28px_rgba(0,0,0,0.3)]">EXPLORE THE FULL MENU <span aria-hidden="true" className="ml-3 text-sm">↗</span></a>
+              <a href="#culture" className="inline-flex items-center justify-center rounded-full border border-white/65 bg-white/[0.06] px-8 py-[1.05rem] text-[10px] tracking-[0.18em] text-white backdrop-blur-sm transition-all duration-300 hover:-translate-y-0.5 hover:border-white hover:bg-white hover:text-[#291b14]">DISCOVER GOJO <span aria-hidden="true" className="ml-3 text-sm">↗</span></a>
             </div>
           </div>
         </div>
